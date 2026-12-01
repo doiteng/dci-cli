@@ -369,6 +369,14 @@ dci list-budgets --output json
 
 When `DCI_API_KEY` is set, the CLI skips the browser-based login and authenticates using the API key directly. Run `dci status` to verify the active auth method.
 
+### AI Hub hosted inference
+
+An AI Hub administrator can provide Codex and Claude Code settings that use
+`dci gateway credential`. Both clients share your DCI CLI browser session. When
+you need to sign in, open the link returned by the gateway, or run
+`dci gateway login-url` to print it. After signing in, return to your client
+and retry the request. Restart the client if it still asks you to sign in.
+
 ## Configuration
 
 Configuration is stored in your OS user config directory:
